@@ -356,6 +356,7 @@ export default function Home() {
     endpoint: string,
     setNotice: (notice: Notice) => void,
     successText: string,
+    failureText?: string,
   ) {
     event.preventDefault();
     const form = event.currentTarget;
@@ -373,9 +374,10 @@ export default function Home() {
       setNotice({
         kind: "error",
         text:
-          error instanceof Error
+          failureText ??
+          (error instanceof Error
             ? error.message
-            : "Could not connect to the backend. Please try again.",
+            : "Could not connect to the backend. Please try again."),
       });
     }
   }
@@ -1043,7 +1045,15 @@ export default function Home() {
               </div>
               <form
                 className="section-card form-card contact-form"
-                onSubmit={(event) => void handleForm(event, "/api/contact", setContactNotice, "Your message has been received. Thank you for reaching out.")}
+                onSubmit={(event) =>
+                  void handleForm(
+                    event,
+                    "/api/contact",
+                    setContactNotice,
+                    "Your message was sent successfully. Thank you for reaching out.",
+                    "Your message was saved, but the email notification could not be sent. Please try again later.",
+                  )
+                }
               >
                 <p className="card-kicker">SEND A MESSAGE</p>
                 <label>Your name<input name="name" required minLength={2} maxLength={80} autoComplete="name" /></label>
