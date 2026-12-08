@@ -1,0 +1,13 @@
+﻿.env
+**/.env
+frontend/.env.local
+**/node_modules/
+**/.venv/
+**/venv/
+**/.next/
+backend/data/*.db
+__pycache__/
+*.py[cod]
+
+*.zip
+.vscode/

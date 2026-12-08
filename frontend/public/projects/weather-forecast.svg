@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="400" y1="0" x2="400" y2="450" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8FC8E7"/>
+      <stop offset=".58" stop-color="#B9DDE9"/>
+      <stop offset="1" stop-color="#E8DCCB"/>
+    </linearGradient>
+    <linearGradient id="sunset" x1="564" y1="40" x2="700" y2="176" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF0B7"/>
+      <stop offset="1" stop-color="#F6B873"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h800v450H0z"/>
+  <circle cx="660" cy="103" r="87" fill="url(#sunset)" fill-opacity=".9"/>
+  <path d="M0 267c82-34 144-33 233-7 84 25 139 22 219-5 110-37 207-29 348 16v179H0V267Z" fill="#729CA5" fill-opacity=".3"/>
+  <path d="M0 318c123-48 233-41 341-4 101 35 238 22 459-30v166H0V318Z" fill="#557F85" fill-opacity=".32"/>
+  <rect x="54" y="38" width="692" height="374" rx="24" fill="#F8FBFC" fill-opacity=".87"/>
+  <text x="91" y="83" fill="#59717C" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="2">LOCAL WEATHER</text>
+  <text x="91" y="123" fill="#223F50" font-family="Arial,sans-serif" font-size="25" font-weight="700">Nashik</text>
+  <text x="91" y="145" fill="#82959D" font-family="Arial,sans-serif" font-size="10">Friday · 20 June</text>
+  <circle cx="621" cy="116" r="28" fill="#F5C66E"/>
+  <path d="M601 123c0-9 7-16 16-16 6 0 11 3 14 8a13 13 0 0 1 4-1c7 0 12 5 12 12 0 7-5 12-12 12h-23c-7 0-11-6-11-12 0-1 0-2 0-3Z" fill="#FFFDF3"/>
+  <text x="91" y="242" fill="#244451" font-family="Arial,sans-serif" font-size="76" font-weight="300">28°</text>
+  <text x="96" y="269" fill="#55717B" font-family="Arial,sans-serif" font-size="14" font-weight="700">Partly cloudy</text>
+  <text x="96" y="289" fill="#82959D" font-family="Arial,sans-serif" font-size="10">Feels like 30° · H 31° · L 22°</text>
+  <path d="M91 316h618" stroke="#DCE6E8"/>
+  <text x="91" y="343" fill="#607984" font-family="Arial,sans-serif" font-size="9" font-weight="700" letter-spacing="1">5-DAY FORECAST</text>
+  <g font-family="Arial,sans-serif" text-anchor="middle">
+    <text x="138" y="371" fill="#70858D" font-size="9">SAT</text>
+    <circle cx="138" cy="389" r="7" fill="#F2C266"/>
+    <text x="138" y="405" fill="#36525D" font-size="9" font-weight="700">30°</text>
+    <text x="260" y="371" fill="#70858D" font-size="9">SUN</text>
+    <path d="M251 392a8 8 0 0 1 15-3 6 6 0 1 1 0 11h-11a5 5 0 0 1-4-8Z" fill="#D2E0E2"/>
+    <text x="260" y="405" fill="#36525D" font-size="9" font-weight="700">29°</text>
+    <text x="382" y="371" fill="#70858D" font-size="9">MON</text>
+    <circle cx="382" cy="389" r="7" fill="#F2C266"/>
+    <text x="382" y="405" fill="#36525D" font-size="9" font-weight="700">31°</text>
+    <text x="504" y="371" fill="#70858D" font-size="9">TUE</text>
+    <path d="M495 392a8 8 0 0 1 15-3 6 6 0 1 1 0 11h-11a5 5 0 0 1-4-8Z" fill="#D2E0E2"/>
+    <text x="504" y="405" fill="#36525D" font-size="9" font-weight="700">28°</text>
+    <text x="626" y="371" fill="#70858D" font-size="9">WED</text>
+    <circle cx="626" cy="389" r="7" fill="#F2C266"/>
+    <text x="626" y="405" fill="#36525D" font-size="9" font-weight="700">32°</text>
+  </g>
+</svg>
