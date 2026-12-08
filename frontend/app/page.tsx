@@ -16,7 +16,6 @@ const apiUrl = process.env.NEXT_PUBLIC_API_URL ?? "http://localhost:8000";
 
 const navigation = [
   { label: "Overview", href: "#overview" },
-  { label: "Practice", href: "#coach" },
   { label: "AI Assistant", href: "#assistant" },
   { label: "Help", href: "#help" },
   { label: "Portfolio", href: "#portfolio" },
@@ -783,6 +782,7 @@ export default function Home() {
             </div>
           </section>
 
+          {false && (
           <section className="section-block coach-section" id="coach">
             <SectionHeading
               eyebrow="PRACTICE & GROW"
@@ -950,6 +950,7 @@ export default function Home() {
               ) : <p className="empty-reviews">Your saved practice sessions will appear here after an AI report is created.</p>}
             </div>
           </section>
+          )}
           <section className="section-block" id="assistant">
             <SectionHeading eyebrow="ASK ANYTHING" title="AI assistant" description="Ask about Anand's portfolio or general topics. Answers about Anand stay grounded in the information on this site." />
             <article className="section-card assistant-card">
