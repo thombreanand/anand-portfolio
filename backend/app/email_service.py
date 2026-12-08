@@ -1,6 +1,9 @@
+import logging
 import os
 import smtplib
 from email.message import EmailMessage
+
+logger = logging.getLogger(__name__)
 
 
 class EmailDeliveryError(Exception):
@@ -61,6 +64,11 @@ def send_contact_email(name: str, email: str, message: str) -> None:
             f"Gmail SMTP failed: {error.smtp_error.decode(errors='replace') if isinstance(getattr(error, 'smtp_error', None), bytes) else str(error)}"
         ) from error
     except OSError as error:
+        logger.exception(
+            "Could not connect to SMTP server %s:%s",
+            smtp_host,
+            smtp_port,
+        )
         raise EmailDeliveryError(
-            "Could not connect to the Gmail SMTP server."
+            "Could not connect to the SMTP server."
         ) from error
