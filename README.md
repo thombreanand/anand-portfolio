@@ -67,10 +67,12 @@ Open <http://localhost:3000>. The frontend uses `NEXT_PUBLIC_API_URL` from `fron
 
 Copy the relevant example files before local development:
 
-- `backend/.env.example` — `FRONTEND_ORIGINS`, `DATABASE_PATH`, `GEMINI_API_KEY`, and `GEMINI_MODEL`
+- `backend/.env.example` — backend origins, database, AI, and email settings
 - `frontend/.env.example` — `NEXT_PUBLIC_API_URL`
 
 Set `GEMINI_API_KEY` in `backend/.env` to enable AI chat and speaking feedback. Create a key in [Google AI Studio](https://aistudio.google.com/apikey), then restart the backend. Gemini free-tier content may be reviewed or used to improve services; do not submit private, sensitive, or confidential information. The API key remains on the backend. Audio is sent only after explicit consent and is not stored by the backend; the frontend keeps practice history in the current browser.
+
+For contact-form email, set `CONTACT_EMAIL_TO` and `RESEND_API_KEY` in the backend environment. The backend uses Resend's HTTPS API when `RESEND_API_KEY` is present; otherwise, it falls back to SMTP. Set `RESEND_FROM_EMAIL` to a sender address verified with Resend. Resend's `onboarding@resend.dev` sender is for testing and can only deliver to the email address associated with your Resend account. For production, verify a domain with Resend and use a sender on that domain. On Render, set these values in the backend service's Environment settings, not just in a local `.env` file.
 
 The backend validates and stores form submissions in SQLite. Reviews remain hidden until approved. In-memory request limits are a basic safeguard; configure a gateway/WAF rate limit for public production deployments.
 
